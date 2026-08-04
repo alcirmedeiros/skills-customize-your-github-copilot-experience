@@ -1,19 +1,35 @@
+# 📘 Atividade: Games in Python
 
-# 🎮 Desafio: Jogo da Forca
+## 🎯 Objetivo
 
-Construa o clássico jogo de adivinhar palavras usando strings, loops e entrada de dados do usuário em Python.
+Desenvolver jogos simples em Python para praticar logica de programacao, controle de fluxo e organizacao do codigo.
 
-## 🎯 O Que Você Vai Construir
+## 📝 Tarefas
 
-Crie um jogo da Forca onde os jogadores adivinham letras para revelar uma palavra oculta antes de esgotar as tentativas.
+### 🛠️ Jogo da Forca
 
-**Habilidades praticadas:** Manipulação de strings, loops, condicionais, seleção aleatória
+#### Descricao
+Crie uma versao em terminal do jogo da forca. O programa deve escolher uma palavra aleatoria e permitir que o jogador tente adivinhar letra por letra ate vencer ou perder.
 
-## ✅ Requisitos Obrigatórios
+#### Requisitos
+O programa concluido deve:
 
-Seu jogo deve:
-- Selecionar palavras aleatoriamente de uma lista predefinida
-- Aceitar palpites de letras e mostrar o progresso atual (formato _ _ _)
-- Rastrear tentativas incorretas restantes
-- Encerrar quando a palavra for adivinhada ou as tentativas esgotarem
-- Exibir mensagens de vitória/derrota
+- Selecionar uma palavra aleatoria de uma lista predefinida.
+- Exibir o progresso da palavra (por exemplo: _ _ _ _ _) apos cada tentativa.
+- Receber uma letra por vez e validar entradas invalidas.
+- Controlar tentativas restantes e encerrar o jogo ao vencer ou perder.
+- Exibir mensagem final de vitoria ou derrota com a palavra correta.
+
+### 🛠️ Pedra, Papel e Tesoura
+
+#### Descricao
+Implemente um jogo em que o usuario joga contra o computador. O jogador escolhe entre pedra, papel ou tesoura, e o programa determina o resultado da rodada.
+
+#### Requisitos
+O programa concluido deve:
+
+- Permitir que o usuario escolha entre pedra, papel ou tesoura.
+- Gerar a escolha do computador de forma aleatoria.
+- Comparar as escolhas e informar se houve vitoria, derrota ou empate.
+- Repetir rodadas ate o usuario decidir encerrar.
+- Mostrar um placar simples com vitorias, derrotas e empates.
