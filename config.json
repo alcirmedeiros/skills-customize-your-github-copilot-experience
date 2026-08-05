@@ -86,6 +86,34 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "prolog-basics",
+      "title": "Prolog Basics",
+      "description": "Introduction to logic programming with facts, rules, and queries in Prolog.",
+      "path": "assignments/prolog-basics",
+      "dueDate": "2026-08-12",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.pl",
+          "type": "txt"
+        }
+      ]
+    },
+    {
+      "id": "prolog-rules-backtracking",
+      "title": "Prolog Rules and Backtracking",
+      "description": "Practice recursive rules and backtracking in Prolog through family-relationship queries.",
+      "path": "assignments/prolog-rules-backtracking",
+      "dueDate": "2026-08-12",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.pl",
+          "type": "txt"
+        }
+      ]
     }
   ]
 }
